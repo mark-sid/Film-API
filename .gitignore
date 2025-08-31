@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# PyCharm
+.idea/
+
+# SQLite database
+films.db
+*.db
+
+# gitignore
+!.gitignore
+
+# env file
+.env
