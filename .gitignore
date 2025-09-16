@@ -1,15 +1,15 @@
-# Virtual environment
+__pycache__/
+*.py[cod]
 .venv/
-
-# PyCharm
+venv/
 .idea/
-
-# SQLite database
-films.db
 *.db
-
-# gitignore
-!.gitignore
-
-# env file
+*.iml
+*.log
+*.sqlite3
+*.pyo
+*.pyd
+Thumbs.db
+.DS_Store
 .env
+
